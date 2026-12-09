@@ -6,11 +6,6 @@ import com.akshay.onemail.entity.HrContact;
 
 import java.util.List;
 
-
-import org.springframework.data.jpa.repository.JpaRepository;
-
-import java.util.List;
-
 public interface HrContactRepository
         extends JpaRepository<HrContact, Long> {
 
