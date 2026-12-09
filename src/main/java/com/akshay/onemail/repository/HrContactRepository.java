@@ -11,15 +11,27 @@ public interface HrContactRepository
 
     boolean existsByEmailIdIgnoreCase(String emailId);
 
+    boolean existsByEmailIdIgnoreCaseAndIdNot(
+        String emailId, Long id
+    );
+
+    List<HrContact> findByHrNameContainingIgnoreCase(
+        String hrName
+    );
+
     List<HrContact> findByCompanyNameContainingIgnoreCase(
-            String companyName
+        String companyName
     );
 
     List<HrContact> findByJobRoleContainingIgnoreCase(
-            String jobRole
+        String jobRole
     );
 
     List<HrContact> findByLocationContainingIgnoreCase(
-            String location
+        String location
+    );
+
+    List<HrContact> findByJobRoleContainingIgnoreCaseAndLocationContainingIgnoreCase(
+        String jobRole, String location
     );
 }
